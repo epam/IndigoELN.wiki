@@ -1,6 +1,6 @@
 # Welcome to the Indigo-ELN-v.-2.0 !
 
-## Indigo ELN features:
+Indigo ELN features:
 - Web-based open source tool
 - Extended user management system (users and roles), variety of access levels
 - Hierarchy of Projects - Notebooks - Experiments - Components
