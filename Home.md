@@ -1,4 +1,4 @@
-# Welcome to the Indigo-ELN-v.-2.0 !
+# Welcome to the Indigo-ELN-v.-2.0
 
 Indigo ELN features:
 - Web-based open source tool
